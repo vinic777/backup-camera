@@ -21,7 +21,12 @@ py camera_backup.py copiar     # etapa 1
 py camera_backup.py mover      # etapa 2 (pede para digitar SIM)
 ```
 
-Os caminhos do cartão e do backup ficam na seção **CONFIGURAÇÃO**, no começo de cada script. Os outros scripts aceitam `--help`.
+Os caminhos ficam na seção **CONFIGURAÇÃO**, no começo de cada script. Por padrão:
+
+- cartão: `D:\DCIM` (ou `D:\DCIM\VIDEO` no `camera_backup.py`)
+- backup: `OneDrive\Pictures\Camera imports`, dentro da pasta do usuário que estiver usando o Windows (o `camera_backup.py` copia para a subpasta `Backup camera`)
+
+Se o cartão tiver outra letra ou o backup ficar em outro lugar, troque os caminhos na CONFIGURAÇÃO ou use `--origem` e `--destino`/`--backup`. Os outros scripts aceitam `--help`.
 
 ## Segurança
 

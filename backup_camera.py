@@ -34,7 +34,8 @@ from pathlib import Path
 
 # ===== CONFIGURAÇÃO PADRÃO =====
 ORIGEM_PADRAO = r"D:\DCIM"
-BACKUP_PADRAO = r"C:\Users\vinic\OneDrive\Pictures\Camera imports"
+# padrão: pasta do usuário atual -> OneDrive\Pictures\Camera imports
+BACKUP_PADRAO = str(Path.home() / "OneDrive" / "Pictures" / "Camera imports")
 # ===============================
 
 EXTENSOES = {

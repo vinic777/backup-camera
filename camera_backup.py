@@ -33,9 +33,10 @@ from pathlib import Path
 
 # ======================= CONFIGURAÇÃO =======================
 ORIGEM = r"D:\DCIM\VIDEO"
-DESTINO = r"C:\Users\vinic\OneDrive\Pictures\Camera imports\2026-08-24"
+# Pasta de backup (padrão: pasta do usuário atual -> OneDrive\Pictures\Camera imports\Backup camera)
+DESTINO = str(Path.home() / "OneDrive" / "Pictures" / "Camera imports" / "Backup camera")
 # Pasta onde procurar cópias já existentes (inclui todas as subpastas de data)
-PROCURAR_EM = r"C:\Users\vinic\OneDrive\Pictures\Camera imports"
+PROCURAR_EM = str(Path.home() / "OneDrive" / "Pictures" / "Camera imports")
 # ============================================================
 
 EXTENSOES = {".mov", ".mp4", ".avi", ".mts", ".mkv", ".3gp", ".jpg", ".jpeg", ".png", ".wav"}
